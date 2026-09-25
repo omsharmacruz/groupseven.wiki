@@ -1,0 +1,1 @@
+Assign x, y, z to Kinley
